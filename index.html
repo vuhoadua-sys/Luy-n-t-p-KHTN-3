@@ -1,0 +1,100 @@
+
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hộp quà tri thức – KHTN 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="snow" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="brand">🎄 HỘP QUÀ TRI THỨC 🎄</div>
+  <div class="sub">Ôn tập cuối học kì I · KHTN 3 · THCS Hoàng Mai</div>
+</header>
+
+<main>
+<section id="intro" class="panel intro">
+  <div class="big-gift">🎁</div>
+  <h1>Chuyến tàu quà Giáng sinh</h1>
+  <p>Mỗi món quà là một câu hỏi. Mở quà, chọn đáp án và tích lũy điểm nhé!</p>
+
+  <label>Họ và tên
+    <input id="studentName" maxlength="80" autocomplete="name" placeholder="Nhập họ và tên">
+  </label>
+
+  <label>Lớp
+    <input id="studentClass" maxlength="20" placeholder="Ví dụ: 8A1">
+  </label>
+
+  <div class="rules">
+    <b>Luật chơi</b><br>
+    ✅ Trả lời đúng: <b>+5 điểm</b><br>
+    ❌ Trả lời sai: <b>−2 điểm</b><br>
+    ⌛ Hết 5 phút: <b>−2 điểm</b> và tự chuyển câu.<br>
+    ⏱️ Mỗi câu có tối đa 5 phút.
+  </div>
+
+  <button id="startBtn" class="primary">MỞ MÓN QUÀ ĐẦU TIÊN ✨</button>
+  <p class="tiny">26 câu hỏi · Thứ tự câu hỏi được giữ nguyên · Phương án trả lời được xáo trộn.</p>
+</section>
+
+<section id="game" class="hidden">
+  <div class="hud">
+    <div class="hudbox">🎁 <span id="progress">Câu 1/26</span></div>
+    <div class="hudbox timer">⏳ <span id="timer">05:00</span></div>
+    <div class="hudbox">⭐ <span id="score">0</span> điểm</div>
+    <button id="musicToggle" class="music-toggle" type="button">🔊 Tắt nhạc</button>
+  </div>
+
+  <div class="gift-row">
+    <div class="gift-icon" id="giftIcon">🎁</div>
+    <div>
+      <div class="eyebrow">MÓN QUÀ GIÁNG SINH</div>
+      <div class="gift-title" id="giftTitle">Món quà số 1</div>
+    </div>
+  </div>
+
+  <article class="question-card">
+    <div class="q-label" id="qLabel">CÂU 1</div>
+    <div class="question" id="questionText"></div>
+    <img id="questionImage" class="question-image hidden" alt="Hình minh họa câu hỏi">
+  </article>
+
+  <div id="options" class="options"></div>
+  <div id="feedback" class="feedback" aria-live="polite"></div>
+
+  <div class="bottomline">
+    <span id="answeredCount">Đã trả lời: 0/26</span>
+    <span>🎄 Cố lên nhé!</span>
+  </div>
+</section>
+
+<section id="result" class="panel hidden">
+  <div class="big-gift">🏆</div>
+  <h1>Chuyến tàu đã về đích!</h1>
+  <p id="thanks"></p>
+
+  <div class="result-grid">
+    <div><b id="finalScore">0</b><span>Điểm</span></div>
+    <div><b id="correctCount">0</b><span>Đúng</span></div>
+    <div><b id="wrongCount">0</b><span>Sai</span></div>
+    <div><b id="timeoutCount">0</b><span>Hết giờ</span></div>
+  </div>
+
+  <div id="saveStatus" class="save-status">Đang gửi kết quả…</div>
+  <h2>🏅 Bảng xếp hạng</h2>
+  <div id="leaderboard" class="leaderboard">Đang tải bảng xếp hạng…</div>
+  <button id="playAgain" class="primary">CHƠI LẠI</button>
+</section>
+</main>
+
+<footer>❄️ Chúc các em học tốt và có một mùa Giáng sinh an lành! ❄️</footer>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
